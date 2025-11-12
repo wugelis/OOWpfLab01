@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAccountLab01", "ConsoleAccountLab01\ConsoleAccountLab01.csproj", "{DCE92650-D704-49B7-9ECB-C71D5BC294AE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UI", "UI", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DAL", "DAL", "{D7FE0E3D-DE0C-46D0-B01F-1B96B337E8A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess.Employees", "DataAccess.Employees\DataAccess.Employees.csproj", "{A2BD6309-2F7A-4744-93B6-EF572876607D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfEmpApp1", "WpfEmpApp1\WpfEmpApp1.csproj", "{5DD5550A-D3E0-42D3-9578-D6404D77E491}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCE92650-D704-49B7-9ECB-C71D5BC294AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCE92650-D704-49B7-9ECB-C71D5BC294AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCE92650-D704-49B7-9ECB-C71D5BC294AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCE92650-D704-49B7-9ECB-C71D5BC294AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2BD6309-2F7A-4744-93B6-EF572876607D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2BD6309-2F7A-4744-93B6-EF572876607D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2BD6309-2F7A-4744-93B6-EF572876607D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2BD6309-2F7A-4744-93B6-EF572876607D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5DD5550A-D3E0-42D3-9578-D6404D77E491}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DD5550A-D3E0-42D3-9578-D6404D77E491}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DD5550A-D3E0-42D3-9578-D6404D77E491}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DD5550A-D3E0-42D3-9578-D6404D77E491}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DCE92650-D704-49B7-9ECB-C71D5BC294AE} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A2BD6309-2F7A-4744-93B6-EF572876607D} = {D7FE0E3D-DE0C-46D0-B01F-1B96B337E8A6}
+		{5DD5550A-D3E0-42D3-9578-D6404D77E491} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6565ED81-43EE-4634-A43F-67539C48B76A}
+	EndGlobalSection
+EndGlobal
