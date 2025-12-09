@@ -7,11 +7,16 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="767*"/>
+            <ColumnDefinition Width="33*"/>
+        </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
             <RowDefinition Height="20*"/>
             <RowDefinition Height="80*"/>
         </Grid.RowDefinitions>
-        <Button Content="我是按鈕" Grid.Row="0" x:Name="btnMyButton" FontSize="36" FontWeight="Bold" Click="btnMyButton_Click" />
-        <DataGrid Grid.Row="1" x:Name="dataGridEmployees" AutoGenerateColumns="True"/>
+        <Button Content="我是按鈕" x:Name="btnMyButton" FontSize="36" FontWeight="Bold" Click="btnMyButton_Click" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="20,0,0,0"/>
+        <Button x:Name="btnShowLoginWindow" Grid.Row="0" HorizontalAlignment="Left" FontSize="36" FontWeight="Bold" VerticalAlignment="Top" Margin="200, 20, 0, 0" Click="btnShowLoginWindow_Click">顯示登入視窗</Button>
+        <DataGrid Grid.Row="1" x:Name="dataGridEmployees" AutoGenerateColumns="True" Grid.ColumnSpan="2"/>
     </Grid>
 </Window>

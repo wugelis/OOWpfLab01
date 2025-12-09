@@ -5,9 +5,9 @@ VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAccountLab01", "ConsoleAccountLab01\ConsoleAccountLab01.csproj", "{DCE92650-D704-49B7-9ECB-C71D5BC294AE}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UI", "UI", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation UI", "Presentation UI", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DAL", "DAL", "{D7FE0E3D-DE0C-46D0-B01F-1B96B337E8A6}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{D7FE0E3D-DE0C-46D0-B01F-1B96B337E8A6}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess.Employees", "DataAccess.Employees\DataAccess.Employees.csproj", "{A2BD6309-2F7A-4744-93B6-EF572876607D}"
 EndProject
@@ -17,6 +17,14 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "方案項目", "方案項�
 	ProjectSection(SolutionItems) = preProject
 		README.md = README.md
 	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{F573A6D9-59EA-4B54-9229-6A979D246555}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{9C52C690-8881-4C96-A4E2-5307E64DF920}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application.AccountLab", "Application.AccountLab\Application.AccountLab.csproj", "{83DC334D-1539-47E1-9BE1-C69078114CD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain.AccountLab", "Domain.AccountLab\Domain.AccountLab.csproj", "{1E32EBB7-8FDC-4D7E-8C45-3BAC7404ED8F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -36,6 +44,14 @@ Global
 		{5DD5550A-D3E0-42D3-9578-D6404D77E491}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5DD5550A-D3E0-42D3-9578-D6404D77E491}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5DD5550A-D3E0-42D3-9578-D6404D77E491}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83DC334D-1539-47E1-9BE1-C69078114CD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83DC334D-1539-47E1-9BE1-C69078114CD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83DC334D-1539-47E1-9BE1-C69078114CD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83DC334D-1539-47E1-9BE1-C69078114CD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E32EBB7-8FDC-4D7E-8C45-3BAC7404ED8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E32EBB7-8FDC-4D7E-8C45-3BAC7404ED8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E32EBB7-8FDC-4D7E-8C45-3BAC7404ED8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E32EBB7-8FDC-4D7E-8C45-3BAC7404ED8F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -44,6 +60,8 @@ Global
 		{DCE92650-D704-49B7-9ECB-C71D5BC294AE} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{A2BD6309-2F7A-4744-93B6-EF572876607D} = {D7FE0E3D-DE0C-46D0-B01F-1B96B337E8A6}
 		{5DD5550A-D3E0-42D3-9578-D6404D77E491} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{83DC334D-1539-47E1-9BE1-C69078114CD4} = {F573A6D9-59EA-4B54-9229-6A979D246555}
+		{1E32EBB7-8FDC-4D7E-8C45-3BAC7404ED8F} = {9C52C690-8881-4C96-A4E2-5307E64DF920}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {6565ED81-43EE-4634-A43F-67539C48B76A}

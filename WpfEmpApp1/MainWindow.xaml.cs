@@ -1,4 +1,5 @@
-﻿using DataAccess.Employees;
+﻿using ApplicationService.AccountLab;
+using DataAccess.Employees;
 using DataAccess.Employees.Context;
 using System;
 using System.Collections.Generic;
@@ -29,11 +30,14 @@ namespace WpfEmpApp1
 
         private void btnMyButton_Click(object sender, RoutedEventArgs e)
         {
-            IEmployeeRepository employeeRepository = new EmployeeRepository();
-            
-            var employees = employeeRepository.GetAllEmployees();
-
+            var employees = new AccountLabSerAppServices().GetAllEmployees();
             dataGridEmployees.ItemsSource = employees;
+        }
+
+        private void btnShowLoginWindow_Click(object sender, RoutedEventArgs e)
+        {
+            LoginWindow login = new LoginWindow();
+            login.ShowDialog();
         }
     }
 }

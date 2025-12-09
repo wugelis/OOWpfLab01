@@ -55,6 +55,10 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Page Include="LoginWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
@@ -62,6 +66,9 @@
     <Compile Include="App.xaml.cs">
       <DependentUpon>App.xaml</DependentUpon>
       <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="LoginWindow.xaml.cs">
+      <DependentUpon>LoginWindow.xaml</DependentUpon>
     </Compile>
     <Compile Include="MainWindow.xaml.cs">
       <DependentUpon>MainWindow.xaml</DependentUpon>
@@ -95,9 +102,17 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\Application.AccountLab\Application.AccountLab.csproj">
+      <Project>{83dc334d-1539-47e1-9be1-c69078114cd4}</Project>
+      <Name>Application.AccountLab</Name>
+    </ProjectReference>
     <ProjectReference Include="..\DataAccess.Employees\DataAccess.Employees.csproj">
       <Project>{a2bd6309-2f7a-4744-93b6-ef572876607d}</Project>
       <Name>DataAccess.Employees</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Domain.AccountLab\Domain.AccountLab.csproj">
+      <Project>{1e32ebb7-8fdc-4d7e-8c45-3bac7404ed8f}</Project>
+      <Name>Domain.AccountLab</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
